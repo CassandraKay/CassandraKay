@@ -78,6 +78,8 @@ through every project I build.
 
 ---
 
+<div align="center">
+  
 ## 🌐 Cassandra's Creations
 
 My creative space for coding, learning, and building!
@@ -86,23 +88,32 @@ My creative space for coding, learning, and building!
 
 *Website currently under development.*
 
-
-
-## 💗 Let's Connect!
-
-I'm always happy to connect with fellow developers, creators, and lifelong learners.
-
+</div>
 ---
 
 <div align="center">
 
-### 💗 Thanks for visiting!
+## 💗 Let's Connect!
 
-🌸 Keep Learning • Keep Building • Keep Creating 🌸
+I'm always happy to connect with fellow developers,
 
-**Made with 💗 by Cassandra Mathews**
+creators, and lifelong learners!
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CassandraKay)
+
+[![Website](https://img.shields.io/badge/Cassandra's_Creations-FF69B4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://cassandrascreations.site)
+
+---
+
+### 🌸 Thanks for Visiting! 🌸
+
+**Keep Learning • Keep Building • Keep Creating**
+
+💗 Made with love and creativity by Cassandra Mathews 💗
 
 </div>
+
+
 
 
 
