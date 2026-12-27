@@ -1,3 +1,6 @@
+<img width="1536" height="229" alt="github-banner" src="https://github.com/user-attachments/assets/d0d29c56-5fc2-4d12-80b1-bf48f05b3f55" />
+
+
 <div align="center">
 
 # 💗 Hey there! I'm Cassandra Mathews!
