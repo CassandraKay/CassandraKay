@@ -1,14 +1,23 @@
-# Hi there! I'm Cassandra Mathews 👋
+<div align="center">
 
-### 💗 Aspiring Full-Stack Developer & Content Creator
+# 💗 Hey there! I'm Cassandra Mathews!
+
+### Aspiring Full-Stack Developer & Content Creator
+
+🌸 Turning creativity into code, one project at a time. 🌸
 
 Welcome to my little corner of GitHub!
 
-I'm a self-taught developer passionate about turning creative ideas into interactive websites and applications.
+I'm a self-taught developer passionate about
 
-I'm currently building my skills in front-end Development while working toward becoming a full-stack developer.
+building beautiful, interactive web experiences.
 
-I believe learning to code is a journey, and I'm excited to share mine one project at a time!
+Currently learning, creating, and growing
+
+through every project I build.
+
+</div>
+
 
 ## 💻 What I'm Working On
 
@@ -20,15 +29,23 @@ I believe learning to code is a journey, and I'm excited to share mine one proje
 
 ## 🛠️ Technologies & Tools
 
-**Languages:**
-- HTML5
-- CSS3
-- JavaScript
+### 💻 Languages
 
-**Tools:** 
-- Visual Studio Code
-- Git
-- GitHub
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### 🛠️ My Tools
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+
 
 **Currently Learning:**
 - Advanced JavaScript concepts
@@ -53,9 +70,19 @@ I'm building Cassandra's Creations as a place to showcase my projects, document 
 
 I'm always happy to connect with fellow developers, creators, and lifelong learners.
 
-Thanks for stopping by!
+---
 
-**Keep learning. Keep building. Keep creating.** 💗
+<div align="center">
+
+### 💗 Thanks for visiting!
+
+🌸 Keep Learning • Keep Building • Keep Creating 🌸
+
+**Made with 💗 by Cassandra Mathews**
+
+</div>
+
+
 
 
 
